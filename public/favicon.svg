@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Aurora</title>
+  <desc id="desc">Aurora butterfly app icon.</desc>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g transform="translate(256 256) rotate(-30) scale(-6.6 6.6) translate(-22.5 -16)">
+    <path d="M28 15C25 7 17 3 10 5C6 6 4 9 4 13C4 18 9 21 16 21C21 21 25 19 28 15Z" fill="none" stroke="#4a4242" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 18C24 19 20 22 18 26C17 29 19 30 22 29C26 28 29 24 30 19" fill="none" stroke="#4a4242" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 15C29 17 30 19 30 22C30 25 29 28 28 30" fill="none" stroke="#4a4242" stroke-width="2.35" stroke-linecap="round"/>
+    <path d="M29 14C31 12 33 11 35 11C38 11 40 13 41 15" fill="none" stroke="#4a4242" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 12C33 9 36 6 39 3" fill="none" stroke="#4a4242" stroke-width="2.35" stroke-linecap="round"/>
+    <path d="M29 13C31 9 31 5 29 2" fill="none" stroke="#4a4242" stroke-width="2.35" stroke-linecap="round"/>
+  </g>
+</svg>

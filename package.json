@@ -1,0 +1,29 @@
+{
+  "name": "mine",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs --mode dev",
+    "build": "tsc && vite build",
+    "preview": "node server.mjs --mode preview",
+    "vercel:chat-env": "node scripts/sync-vercel-chat-env.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.104.0",
+    "chart.js": "^4.4.2",
+    "lucide-react": "^0.344.0",
+    "marked": "^18.0.2",
+    "NeteaseCloudMusicApi": "^4.31.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.2.0"
+  }
+}

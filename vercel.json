@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "functions": {
+    "api/sister-chat.js": {
+      "maxDuration": 60,
+      "regions": ["hnd1"]
+    },
+    "api/daily-summary.js": {
+      "maxDuration": 60,
+      "regions": ["hnd1"]
+    },
+    "api/cron-daily-summary.js": {
+      "maxDuration": 60,
+      "regions": ["hnd1"]
+    },
+    "api/music.js": {
+      "maxDuration": 60,
+      "regions": ["hnd1"]
+    },
+    "api/wechat.js": {
+      "maxDuration": 60,
+      "regions": ["hnd1"]
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron-daily-summary",
+      "schedule": "0 16 * * *"
+    }
+  ],
+  "rewrites": [
+    { "source": "/api/music/:path*", "destination": "/api/music?path=:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
